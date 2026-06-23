@@ -53,7 +53,7 @@ Execute the dev server process cleanly:
 npm run dev
 ```
 
-The terminal will launch the bundler and notify you that the development server is active. Securely preview your app at [http://localhost:3000](http://localhost:3000).
+The terminal will launch the bundler and notify you that the development server is active. Securely preview your app at [http://localhost:3000] (http://localhost:3000).
 
 ### 5. Production Builds
 To compile and dry-run code for a deployment stage:
