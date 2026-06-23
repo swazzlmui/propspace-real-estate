@@ -1,0 +1,6 @@
+{
+  "name": "PropSpace",
+  "description": "A premium full-stack property listing platform featuring secure JWT authentication, user profile management, search & filter, and multi-option listings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

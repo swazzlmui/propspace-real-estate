@@ -1,0 +1,153 @@
+{
+  "users": [
+    {
+      "id": "user-1782172516250-lh32",
+      "email": "yohpreciousenongene@gmail.com",
+      "username": "yoh",
+      "passwordHash": "$2b$10$X2MNH73DVDa/g/5TCaF5EOmBUKMlZYUWXls5yU.D4VP7XuR5UyHmW",
+      "avatarUrl": "https://api.dicebear.com/7.x/initials/svg?seed=yoh",
+      "createdAt": "2026-06-22T23:55:16.250Z"
+    },
+    {
+      "id": "user-1782174355481-k56c",
+      "email": "Tatamodepet@gmail.com",
+      "username": "swazito",
+      "passwordHash": "$2b$10$fiwyuX3Np6TRTwM3HJ7dRuITVs/HxOdA/BlXUT0abeI/sGw6pLMha",
+      "avatarUrl": "https://api.dicebear.com/7.x/initials/svg?seed=swazito",
+      "createdAt": "2026-06-23T00:25:55.481Z"
+    }
+  ],
+  "properties": [
+    {
+      "id": "prop-1",
+      "title": "Luxury Penthouse with Skyline Views",
+      "description": "Stunning penthouse in the heart of London featuring floor-to-ceiling windows, private elevator, state-of-the-art kitchen, and an expansive wraparound terrace overlooking the skyline.",
+      "price": 3200,
+      "city": "London",
+      "country": "United Kingdom",
+      "propertyType": "Apartment",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?w=800&auto=format&fit=crop&q=60"
+      ],
+      "userId": "system-owner",
+      "username": "Alex_Sovereign",
+      "phone": "+44 7911 123456",
+      "createdAt": "2026-06-19T23:44:27.925Z"
+    },
+    {
+      "id": "prop-2",
+      "title": "Cozy Modernist Loft",
+      "description": "A gorgeous industrial-style studio in Paris containing exposed brick walls, steel beams, polished concrete floors, and a modern lofted bedroom profile. Perfect for creative professionals.",
+      "price": 1450,
+      "city": "Paris",
+      "country": "France",
+      "propertyType": "Studio",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&auto=format&fit=crop&q=60"
+      ],
+      "userId": "system-owner",
+      "username": "Chantal_Studio",
+      "phone": "+33 6 1234 5678",
+      "createdAt": "2026-06-21T23:44:27.926Z"
+    },
+    {
+      "id": "prop-3",
+      "title": "Spacious Suburban Family House",
+      "description": "An elegant, light-filled 4-bedroom house with a large manicured private garden, high ceilings, a two-car garage, and top-tier smart home security systems installed throughout.",
+      "price": 4500,
+      "city": "New York",
+      "country": "United States",
+      "propertyType": "House",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&auto=format&fit=crop&q=60"
+      ],
+      "userId": "system-owner-2",
+      "username": "David_Homer",
+      "phone": "+1 555-0199",
+      "createdAt": "2026-06-17T23:44:27.926Z"
+    },
+    {
+      "id": "prop-4",
+      "title": "Minimalist Zen Studio",
+      "description": "Elegant, compact studio listing featuring custom Japanese tatami aesthetics, sliding screens, modern clean-line bathroom fixtures, and an air of tranquility. Close to popular dining and transit.",
+      "price": 120000,
+      "city": "Tokyo",
+      "country": "Japan",
+      "propertyType": "Studio",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=800&auto=format&fit=crop&q=60"
+      ],
+      "userId": "system-owner-2",
+      "username": "David_Homer",
+      "phone": "+1 555-0199",
+      "createdAt": "2026-06-22T23:44:27.926Z"
+    },
+    {
+      "id": "prop-5",
+      "title": "Luxury Bonapriso Suite",
+      "description": "A premium 2-bedroom serviced apartment situated in the high-ticket Bonapriso residential hub of Douala, Cameroon. Safe high-rise apartment features 24/7 security concierge, soundproof design, high-frequency generator backup, and modern air conditioning system throughout.",
+      "price": 350000,
+      "city": "Douala",
+      "country": "Cameroon",
+      "propertyType": "Apartment",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&auto=format&fit=crop&q=60"
+      ],
+      "userId": "system-owner",
+      "username": "Alex_Sovereign",
+      "phone": "+237 670 123 456",
+      "createdAt": "2026-06-20T23:44:27.926Z"
+    },
+    {
+      "id": "prop-6",
+      "title": "Bastos Diplomatic Mansion",
+      "description": "An elegant multi-level family mansion located in the premier diplomatic avenue of Bastos, Yaoundé. Encompasses custom marble floor corridors, grand balconies, double-gated 24h entry access, high ceilings, a massive lush green manicured garden, and service quarters.",
+      "price": 750000,
+      "city": "Yaoundé",
+      "country": "Cameroon",
+      "propertyType": "House",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&auto=format&fit=crop&q=60"
+      ],
+      "userId": "system-owner-2",
+      "username": "David_Homer",
+      "phone": "+1 555-0199",
+      "createdAt": "2026-06-18T23:44:27.926Z"
+    },
+    {
+      "id": "prop-7",
+      "title": "Oceanview Residence Victoria Island",
+      "description": "A gorgeous, highly design-forward 3-bedroom sky-high suite looking out over the Atlantic sea. Located on Victoria Island, Lagos, Nigeria, featuring absolute luxury fitments, fully integrated smart kitchen appliances, personal gym, and swimming pool access.",
+      "price": 1200000,
+      "city": "Lagos",
+      "country": "Nigeria",
+      "propertyType": "Apartment",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&auto=format&fit=crop&q=60"
+      ],
+      "userId": "system-owner",
+      "username": "Alex_Sovereign",
+      "phone": "+234 803 456 7890",
+      "createdAt": "2026-06-15T23:44:27.926Z"
+    },
+    {
+      "id": "prop-8",
+      "title": "Kreuzberg Art-Deco Studio",
+      "description": "A cozy high-ceiling bohemian design loft in the heart of Kreuzberg, Berlin, Germany. Decorated with minimalist industrial accents, fully restored parquet surfaces, warm lighting accents, and dynamic city life adjacent.",
+      "price": 1350,
+      "city": "Berlin",
+      "country": "Germany",
+      "propertyType": "Studio",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&auto=format&fit=crop&q=60"
+      ],
+      "userId": "system-owner",
+      "username": "Chantal_Studio",
+      "phone": "+49 30 123456",
+      "createdAt": "2026-06-12T23:44:27.926Z"
+    }
+  ]
+}
